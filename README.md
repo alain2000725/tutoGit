@@ -1,0 +1,1 @@
+Ce depot presente les configuations de bases pour un debut sur gitup
